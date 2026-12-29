@@ -1,0 +1,1 @@
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/scene-dark.svg"><img src="assets/scene-light.svg" width="100%" alt="One pen line draws a cup, a computer and a tree. The prompt says: make it snow. And it snows."></picture>
